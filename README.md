@@ -26,3 +26,10 @@
 - **Chapter # 10: Business Process Modelling and Business Modelling** [Video](https://youtu.be/bjsJ5CW_Ldc?si=bUcL0s5ys5HOZTVY)
 - **Chapter # 11: Gaps Identification and Strategies to Bridge the Gap** [Video](https://youtu.be/8lGK-e74eGM?si=UFvLho3dE6We493g)
 
+---
+
+## About the author
+
+**Kamran Qadir** is a software, AI and data consultant and the founder of [Transynq](https://transynq.io), a transport management system.
+
+[kamranqadir.com](https://kamranqadir.com) · [More repositories](https://qadir0108.github.io/open-source/) · [LinkedIn](https://www.linkedin.com/in/kamranqadir)
